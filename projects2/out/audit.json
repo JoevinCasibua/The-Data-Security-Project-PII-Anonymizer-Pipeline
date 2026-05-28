@@ -1,0 +1,10 @@
+{
+  "rows": 5,
+  "masked": {
+    "email": 5,
+    "phone": 5,
+    "credit_card": 5,
+    "ssn": 2,
+    "ipv4": 4
+  }
+}

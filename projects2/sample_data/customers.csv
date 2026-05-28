@@ -1,0 +1,6 @@
+id,name,email,phone,credit_card,ssn,ip_address,note
+1,Juan Dela Cruz,juan@gmail.com,+63 917 123 4567,4111-1111-1111-1111,123-45-6789,192.168.1.10,VIP customer since 2019
+2,Maria Santos,maria.santos@company.co.uk,(02) 8123 4567,5555 5555 5555 4444,987-65-4321,10.0.0.42,Premium tier
+3,Jose Rizal,j.rizal+filter@example.org,09171234567,378282246310005,,172.16.0.7,Bilingual support
+4,Andres Bonifacio,andres@katipunan.ph,+1-555-867-5309,6011111111111117,,,Marketing opt-in
+5,Gabriela Silang,gabriela@subdomain.example.io,555.867.5309,30569309025904,,8.8.8.8,Returning customer

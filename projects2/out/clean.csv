@@ -1,0 +1,6 @@
+id,name,email,phone,credit_card,ssn,ip_address,note
+1,Juan Dela Cruz,j***@gmail.com,********4567,************1111,***-**-6789,192.168.*.*,VIP customer since 2019
+2,Maria Santos,m***********@company.co.uk,******4567,************4444,***-**-4321,10.0.*.*,Premium tier
+3,Jose Rizal,j*************@example.org,*******4567,***********0005,,172.16.*.*,Bilingual support
+4,Andres Bonifacio,a*****@katipunan.ph,*******5309,************1117,,,Marketing opt-in
+5,Gabriela Silang,g*******@subdomain.example.io,******5309,**********5904,,8.8.*.*,Returning customer
